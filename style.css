@@ -1,0 +1,620 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inconsolata";
+    scroll-behavior: smooth;
+}
+body{
+background-color: #5672B1;
+}
+#pagina{
+
+height: 620vh;
+}
+#pages{
+background-color: #514E4E;
+height: 100px;
+width: 100%;
+
+}
+#pag{
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 100px;
+height: 100%;
+}
+#pag a{
+font-size: 25px;
+font-weight: bold;
+text-decoration: none;
+color: white;
+}
+
+#nome{
+font-size: 24px;
+color: white;
+font-weight: bold;
+position: absolute;
+left: 1450px;
+top: 30px;
+
+}
+#darkmode svg{
+height: 25px;
+position: absolute;
+left: 50%;
+top: 50%;
+transform: translate(-50%,-50%);
+}
+#lua{
+opacity: 0;
+}
+#darkmode{
+background-color: white;
+height: 50px;
+position: absolute;
+width: 50px;
+left: 1700px;
+top: 20px;
+border-radius: 50%;
+transition: 0.5s;
+}
+#dark{
+height: 50px;
+position: absolute;
+width: 50px;
+opacity: 0;
+}
+.escuro{
+background-color: #2c395a;
+transition: 0.5s;
+}
+#cli{
+font-size: 30px;
+margin-left: 850px;
+}
+
+#apresentacao > #ola{
+position: absolute;
+width: 350px;
+font-size: 50px;
+font-weight: bold;
+color: white;
+left: 850px;
+top: 150px;
+vertical-align: middle;
+}
+#v{
+    position: absolute;
+    width: 500px;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    left: 730px;
+    top: 200px;
+    vertical-align: middle;
+}
+.eu{
+position: absolute;
+left: 200px;
+top: 35%;
+}
+#texti{
+position: absolute;
+width: 800px;
+left: 40%;
+top: 40%;
+font-size: 40px;
+line-height: 55px;
+text-align: center;
+}
+#texti p{
+padding-left: 20px;
+}
+
+
+#skills p{
+position: absolute;
+left: 50%;
+top: 90%;
+font-size: 60px;
+font-weight: bold;
+color: white;
+transform: translate(-50%,-50%);
+}
+#bloco{
+display: grid;
+gap: 20px;
+grid-template-columns: 1fr 1fr 1fr;
+width: 60%;
+margin: auto;
+margin-top: 900px;
+text-align: center;
+align-items: center;
+}
+#b1{
+width: 100%;
+height: 210px;
+background-color: #514E4E;
+transition: 0.5s;
+}
+#b1:hover{
+margin-top: 15%;
+}
+#b2{
+width: 100%;
+height: 210px;
+background-color: #514E4E;
+transition: 0.5s;
+}
+#b2:hover{
+margin-top: 15%;
+}
+#b3{
+width: 100%;
+height: 210px;
+background-color: #514E4E;
+transition: 0.5s;}
+#b3:hover{
+margin-top: 15%;
+}
+#bd{
+    width: 100%;
+    height: 210px;
+    background-color: white;
+}
+#bd1{
+    width: 100%;
+    height: 210px;
+    background-color: white;
+}
+#bd2{
+    width: 100%;
+    height: 210px;
+    background-color: white;
+}
+#html{
+font-size: 40px;
+
+}
+#c{
+font-size: 40px;
+
+}
+#sql{
+font-size: 40px;
+}
+#modht::backdrop{
+background-color: rgba(0, 0, 0, 0.6);
+}
+#modht{
+width: 300px;
+height: 300px;
+position: fixed;
+margin-left: 42%;
+margin-top: 17%;
+font-size: 28px;
+align-items: center;
+text-align: center;
+}
+#modc::backdrop{
+    background-color: rgba(0, 0, 0, 0.6);
+    }
+#modc{
+    width: 300px;
+    height: 300px;
+    position: fixed;
+    margin-left: 42%;
+    margin-top: 17%;
+    font-size: 28px;
+    align-items: center;
+    text-align: center;
+}
+#modsql::backdrop{
+    background-color: rgba(0, 0, 0, 0.6);
+    }
+#modsql{
+    width: 300px;
+    height: 300px;
+    position: fixed;
+    margin-left: 42%;
+    margin-top: 17%;
+    font-size: 28px;
+    align-items: center;
+    text-align: center;
+}
+
+#mim>p{
+margin-top: 10%;
+font-size: 60px;
+font-weight: bold;
+color: white;
+margin-left: 42%;
+}
+#borda{
+height: 750px;
+width: 95%;
+background-color: #514E4E;
+margin-top: 7%;
+border: none;
+border-radius: 50px;
+margin-left: 2.5%;
+}
+#txt{
+width: 50%;
+font-size: 45px;
+padding-top: 120px;
+padding-left: 50px;
+}
+#eu2{
+position: absolute;
+right: 10%;
+top: 1800px;
+width: 30%;
+}
+
+#projeto p{
+font-size: 60px;
+margin-top: 10%;
+margin-left: 42%;
+color: white;
+font-weight: bold;
+}
+
+#primo{
+margin-top: 2%;
+margin-left: 15%;
+width: 70%;
+height: 900px;
+}
+#primo2{
+z-index: 1;
+position: absolute;
+left: 15%;
+width: 70%;
+height: 1000px;
+}
+#seupai svg{
+width: 30px;
+margin-left: 50%;
+transform: translate(-50%, -50%);
+margin-top: 50%;
+z-index: 99;
+}
+#seupai{
+width: 50px;
+height: 50px;
+background-color: #514E4E;
+border-radius: 100px;
+margin-left: 81.5%;
+position: absolute;
+top: 3200px;
+z-index: 99;
+}
+#suamae svg{
+width: 30px;
+margin-left: 50%;
+transform: translate(-50%, -50%);
+margin-top: 50%;
+z-index: 99;
+}
+#suamae{
+width: 50px;
+height: 50px;
+background-color: #514E4E;
+border-radius: 100px;
+margin-left: 16%;
+position: absolute;
+top: 3200px;
+z-index: 99;
+}
+#left{
+position: absolute;
+top: 3200px;
+width: 50px;
+height: 50px;
+left: 16%;
+opacity: 0;
+z-index: 99;
+}
+#right{
+position: absolute;
+top: 3200px;
+width: 50px;
+height: 50px;
+left: 81.5%;
+opacity: 0;
+z-index: 99;
+}
+#git{
+margin-top: 5%;
+margin-left: 45%;
+}
+#link1{
+width: 300px;
+height: 60px;
+margin-left: 41%;
+margin-top: 2%;
+background-color: #514E4E;
+border-radius: 10px;
+}
+#link{
+text-decoration: none;
+color: white;
+font-size: 30px;
+font-weight: bold;
+padding: 50px;
+}
+
+#p1{
+font-size: 50px;
+color: white;
+font-weight: bold;
+margin-top: 10%;
+margin-left: 44%;
+}
+#conts{
+margin-top: 5%;
+align-items: center;
+align-self: center;
+justify-content: center;
+display: grid;
+grid-template-columns: 2fr 2fr;
+grid-template-rows: 2fr 2fr;
+margin-left: 15%;
+}
+#email{
+font-size: 30px;
+color: white;
+}
+#tel{
+font-size: 40px;
+color: white;
+}
+#hub{
+font-size: 55px;
+color: white;
+}
+#p2{
+font-size: 50px;
+color: white;
+font-weight: bold;
+margin-top: 10%;
+margin-left: 39%;
+}
+#form1{
+width: 90%;
+height: 800px;
+background-color: #514E4E;
+margin-left: 5%;
+margin-top: 2%;
+border-radius: 20px;
+}
+#campos{
+display: grid;
+grid-template-columns: 2fr 2fr;
+grid-template-rows: 3fr 3fr;
+width: 100%;
+height: 100%;
+}
+#name{
+width: 700px;
+height: 80px;
+margin-top: 6%;
+margin-left: 8%;
+font-size: 30px;
+border-radius: 20px;
+}
+#mail{
+width: 700px;
+height: 80px;
+margin-top: 6%;
+margin-left: 10%;
+font-size: 30px;
+border-radius: 20px;
+}
+#men{
+height: 350px;
+width: 800px;
+margin-left: 52%;
+font-size: 40px;
+border-radius: 20px;
+resize: none;
+margin-bottom: 10%;
+}
+#subm{
+width: 100px;
+height: 50px;
+margin-top: 50%;
+font-size: 20px;
+border-radius: 10px;
+}
+#rod{
+display: flex;
+flex-direction: row;
+height: 115px;
+width: 100%;
+background-color: #514E4E;
+margin-top: 10%;
+gap: 50px;
+align-items: center;
+justify-content: center;
+}
+
+@media(max-width: 550px){
+    #pagina{
+    height: 90vh;
+    }
+    #pages{
+        position: absolute;
+        left: 0;
+        width: 1200px;
+    }
+    #pag{
+    left: 0;
+    position: absolute;
+    }
+    #nome{
+    position: absolute;
+    left: 770px;
+    }
+    #darkmode{
+    position: absolute;
+    left: 1000px;
+    }
+    #ola{
+    margin-left: -350px;
+    }
+    #v{
+        margin-left: -350px;
+    }
+    .eu{
+    width: 300px;
+    position: absolute;
+    left: 50px;
+    }
+    #texti{
+    width: 700px;
+    position: absolute;
+    left: 400px;
+    }
+    #cli{
+    margin-top: 250px;
+    margin-left: 520px;
+    }
+    #skills > p{
+    margin-left: 320px;
+    }
+    #bd{
+    margin-top: -500px;
+    width: 300px;
+    }
+    #bd1{
+        margin-top: -500px;
+        width: 300px;
+    }
+    #bd2{
+        margin-top: -500px;
+        width: 300px;
+    }
+    #html{
+        position: absolute;
+        top: 1100px;
+        left: 150px;
+    }
+    #c{
+        position: absolute;
+        top: 1100px;
+        left: 550px;
+    }
+    #sql{
+        position: absolute;
+        top: 1100px;
+        left: 755px;
+    }
+    #mim p{
+    position: absolute;
+    left: 200px;
+    width: 400px;
+    }
+    #borda{
+    width: 1100px;
+    }
+    #txt{
+    width: 1000px;
+    }
+    #eu2{
+    position: absolute;
+    left: 900px;
+    }
+    #projeto p{
+    position: absolute;
+    left: 200px;
+    }
+    #primo2{
+        position: absolute;
+        top: 2160px;
+        width: 955px;
+    }
+    #primo{
+    z-index: 0;
+    margin-top: 250px;
+    width: 955px;
+    }
+    #left{
+    position: absolute;
+    top: 2700px;
+    z-index: 99;
+    opacity: 0;
+    }
+    #right{
+    position: absolute;
+    top: 2700px;
+    left: 980px;
+    opacity: 0;
+    z-index: 99;
+    }
+    #seupai{
+    position: absolute;
+    top: 2700px;
+    left: 530px;
+    }
+    #suamae{
+    position: absolute;
+    top: 2700px;
+    }
+    #git{
+    position: absolute;
+    left: 250px;
+    }
+    #link1{
+    position: absolute;
+    top: 3350px;
+    left: 190px;
+    }
+    #p1{
+        margin-top: 350px;
+        margin-left: 450px;
+    }
+    #email{
+    margin-left: 500px;
+    }
+    #tel{
+    margin-left: 50px;
+    }
+    #hub{
+    margin-left: 800px;
+    }
+    #p2{
+    margin-left: 500px;
+    }
+    #form1{
+    width: 1065px;
+    }
+    #name{
+        margin-left: 50px;
+        width: 400px;
+    }
+    #mail{
+    margin-left: -450px;
+    margin-top: 60px;
+    width: 400px;
+    }
+    #men{
+    margin-left: 40px;
+    width: 990px;
+    }
+    #subm{
+    margin-top: 400px;
+    margin-left: -550px;
+    }
+
+    #rod{
+    width: 1115px;
+    }
+    #rod h1{
+    margin-left: 20px;
+    }
+}
